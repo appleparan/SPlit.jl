@@ -1,7 +1,7 @@
 name = "SPlit"
 uuid = "6b22f1a1-5f68-5715-9b23-279ae752cb98"
-authors = ["Jongsu Kim <jongsukim8@gmail.com> and contributors"]
 version = "0.6.0"
+authors = ["Jongsu Kim <jongsukim8@gmail.com> and contributors"]
 
 [deps]
 CategoricalArrays = "324d7699-5711-5eae-9e2f-1d82baa6b597"
@@ -18,7 +18,7 @@ CategoricalArrays = "0.10, 1"
 DataFrames = "1.7"
 Distances = "0.10"
 LinearAlgebra = "1"
-NearestNeighbors = "0.4"
+NearestNeighbors = "0.4, 1"
 Random = "1"
 Statistics = "1"
 StatsBase = "0.34"
